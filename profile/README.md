@@ -1,3 +1,5 @@
+![Tycode — Websites, Mobile Apps & AI Automation](./banner.jpg)
+
 # Tycode
 
 **Idea into code. Code into action.**
